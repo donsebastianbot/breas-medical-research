@@ -1,0 +1,51 @@
+# SOURCES
+
+Fuentes oficiales utilizadas:
+
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Brochure_2022_EN_d7c0437215.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Every_Ware_product_specification_3b4f8c4518.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/NIPPY_4_Product_Specification_Rev6_3a771ec335.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/NIPPY_4_Product_Specification_Rev6_5ca04a526c.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Quickguide_Nippy4_007612_M_2_En_Eu_af9546350d.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Quickguide_Nippy4_P_007768_M_2_En_Eu_2aad57b42f.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Quickguide_Vivo1_2_3_007613_En_Eu_M_1_5fce96e779.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Quickguide_Vivo1_2_3_007613_En_Eu_M_1_a4cb859c4a.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Quickguide_Vivo1_2_3_007613_En_Eu_M_1_c3245e4b3b.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Quickguide_Vivo45_007610_M_2_En_Eu_545cfb3b5d.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Quickguide_Vivo45_LS_007726_M_2_En_Eu_2eb0fc8b06.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/U_Nippy4_007303_1_3_en_GB_803ec2cd66.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/U_Nippy_4_006553_1_3_en_GB_bd3f147713.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/U_Vivo45_006149_N_1_en_EU_4715dd88fc.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/U_Vivo45_LS_007300_N_1_en_EU_49c086b99c.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/U_Vivo_1_007227_F_3_en_EU_341d87a11f.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/U_Vivo_2_007229_F_3_en_EU_d13646920e.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/U_Vivo_3_007231_F_3_en_EU_39c518810c.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/U_Vivo_65_006150_N_1_en_EU_423ca3d293.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/User_Instructions_i_Link_by_Breas_ENG_Rev_5_1_c010f68765.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Vivo1_product_specification_rev7_d16d0cc462.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Vivo2_product_specification_rev7_7354ba0bda.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Vivo3_product_specification_rev7_052ecad94c.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Vivo45_LS_Product_Specification_rev6_a54a545c5d.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Vivo45_Product_Specification_rev7_013cc8365b.pdf
+- https://app-strapi-breas-mmroov8t4t.azurewebsites.net/uploads/Vivo65_Product_Specification_rev3_362c2e3c71.pdf
+- https://www.breas.com/en/products/accessories/clearo-clinical-user-manual
+- https://www.breas.com/en/products/accessories/clearo-technical-manual
+- https://www.breas.com/en/products/accessories/clearo-user-manual
+- https://www.breas.com/en/products/airway-clearance
+- https://www.breas.com/en/products/airway-clearance/clearo
+- https://www.breas.com/en/products/bi-level
+- https://www.breas.com/en/products/bi-level/nippy-4
+- https://www.breas.com/en/products/bi-level/vivo-1
+- https://www.breas.com/en/products/bi-level/vivo-2
+- https://www.breas.com/en/products/bi-level/vivo-3
+- https://www.breas.com/en/products/bi-level/vivo-45
+- https://www.breas.com/en/products/life-support
+- https://www.breas.com/en/products/life-support/nippy-4plus
+- https://www.breas.com/en/products/life-support/vivo-45ls
+- https://www.breas.com/en/products/life-support/vivo-65
+- https://www.breas.com/en/products/monitoring
+- https://www.breas.com/en/products/monitoring/everyware
+- https://www.breas.com/robots.txt
+- https://www.breas.com/sitemap.xml
+
+- Fecha de consulta global: 2026-03-05
